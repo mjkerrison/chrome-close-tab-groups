@@ -20,6 +20,21 @@ Click the extension icon in your toolbar to see two options:
 - **Close All Groups** - Closes all grouped tabs
 - **Ungroup All (Keep Tabs)** - Removes groupings, keeps tabs open
 
+## Limitation: Saved vs Active Tab Groups
+
+Chrome has two types of tab groups:
+
+1. **Active tab groups** - Currently open with visible tabs
+2. **Saved tab groups** - Collapsed/dormant groups shown as pills that restore when clicked
+
+This extension can only manage **active** tab groups. Chrome's extension API (`chrome.tabGroups`) does not provide access to saved/dormant groups.
+
+If you have saved groups you want to remove, you'll need to either:
+- Right-click each saved group pill → "Delete group"
+- Or open them first (click the pill to restore), then use this extension
+
+Unfortunately Google hasn't exposed saved tab groups to the extension API yet.
+
 ## Why?
 
 Built for users of Claude in Chrome who accumulate many "Claude" tab groups that linger after sessions end.
